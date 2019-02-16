@@ -12,6 +12,10 @@ You are, however, allowed to write your own helper functions, initialize your ow
 
 At initialization, you will get a copy of the initial 2D grid of Tile objects (look at the Tile page for more information). Use this time to do any precomputation you need to do, such as finding the positions of the tiles in the Google booth or figuring out where the line for Bloomberg is.
 
+You will also get a dictionary of company informations. This dictionary is a mapping of company names to point values. The point value that is stored is the "major reward"; that is, you will receive these number of points if you talk to the company with your main bot (the first bot). Other bots will receive only half the number of points. 
+
+As mentioned in the writeup, talking to the same company multiple times will result in less rewards, since the recruiters notice you. Note that the updated reward values are not reflected in the dictionary you get at initialization.
+
 ## Step
 
 ### Description
