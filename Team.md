@@ -1,5 +1,3 @@
-# Team
-
 The Team class is where you will write all of your code. The methods are described below.
 
 ## What you should not be doing
