@@ -1,5 +1,3 @@
-# Tile
-
 The Tile class contains information about what is on the tile and what it is a part of. A Tile can be either be part of a booth, be part of a line, or neither.
 
 ## Methods
