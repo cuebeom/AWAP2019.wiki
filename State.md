@@ -1,5 +1,3 @@
-# State
-
 The State class stores information about a single bot. It contains the following information.
 
 ### `state.dir`
