@@ -1,5 +1,7 @@
 Running your code is simple! The two main files we have provided for you to run your code are `main.py` and `visualizer.py`. The command line arguments for each are listed below.
 
+You **must** run `main.py` first before running the visualizer. `main.py` creates the log files for the visualizer to act upon, and so to see your latest run, run `main.py` before running the visualizer.
+
 ## `main.py`
 `main.py` is the main file for running your code. Its command line arguments are
 
