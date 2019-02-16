@@ -33,6 +33,39 @@ python main.py --board_file gates4 --log_file test
 python main.py --board_file sample --debug
 ```
 
+Debug is meant to help give you a global state of the board so you can view your bots without the need for a visualizer. The tile will have different representations - the source code for tile is provided as such
+
+### Tile class
+```
+class Tile:
+
+    def __repr__(self):
+        if not booth:
+            return "BOOTH"
+        if not visible:
+            return "TXXXX"
+        if end_of_line:
+            return "E%02d%02d" % (len(self.bots), len(self.bots_in_line))
+        if line:
+            return "L%02d%02d" % (len(self.bots), len(self.bots_in_line))
+        # if it's a normal tile it shows up as
+        return "T%02d%02d" % (len(self.bots), len(self.bots_in_line))
+```
+### State class
+```
+class State:
+   def __repr__(self):
+        return "ID_%02d @%02d.%02d P_%02d_T_%02d_L_%02d" % (
+            self.id, self.x, self.y, self.progress, self.threshold, self.line_pos)
+```
+ID is 0, 1, 2, or 3 depending on which bot you are.
+(x, y) are your coordinate location.
+Progress is how much progress you've made talking to a recruiter if you are at the front.
+Threshold is the "stickiness", or how many moves you need to repeat before you can move into a tile.
+Line_pos is your position in the line.
+
+Ask us in #help if you have any questions interpreting this.
+
 ## `visualizer.py`
 
 The visualizer file is for visualizing your log file. It reads from the log file that `main.py` generates while running. It uses a similar file format scheme as `main.py`. It has `--board_directory`, `--board_file`, `--log_directory`, and `log_file`, all of which act in the same manner that `main.py` does. The only different command line argument here is
