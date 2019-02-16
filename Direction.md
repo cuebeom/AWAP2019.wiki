@@ -1,4 +1,4 @@
-The Direction class is an Enum type that represents the possible movements in the game. The possible movements are listed below.
+The Direction class is an Enum that represents the possible movements in the game. The possible movements are listed below.
 
 ### `Direction.LEFT`, `Direction.UP`, `Direction.RIGHT`, `Direction.DOWN`
 
