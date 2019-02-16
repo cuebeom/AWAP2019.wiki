@@ -30,4 +30,8 @@ This method returns the number of turns it takes to move to a tile. As explained
 
 This method returns `True` if the tile is visible to the player, and `False` if the tile is not visible to the player.
 
+### `Tile.get_loc()`
+
+Returns the tuple (x, y) of the object.
+
 More about movement is explained in the Direction page.
