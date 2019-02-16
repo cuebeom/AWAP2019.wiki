@@ -10,7 +10,7 @@ The State object has a variable `id` that contains the ID of the bot that this S
 
 ### `state.x`, `state.y`
 
-`x` and `y` represent the (x, y) position of the bot.
+`x` and `y` represent the (x, y) position of the bot. The location of the bot is in array format; that is, in a 2D array, the position (x, y) represents `arr[x][y]`.
 
 ### `state.progress`
 
