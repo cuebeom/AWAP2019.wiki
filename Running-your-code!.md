@@ -10,10 +10,10 @@ Has a default value of 300. This is the upper limit on the number of turns in a 
 The score threshold has a base threshold of 200.
 
 ### `--board_directory`
-This is the directory that holds each of the board files. The default value is `board/`; unless you plan on moving the board directory, this should not have to be specified.
+This is the directory that holds each of the board files. The default value is `boards/`; unless you plan on moving the board directory, this should not have to be specified.
 
 ### `--log_directory`
-Similarly, this is the directory for the log files. The default value is `log/`.
+Similarly, this is the directory for the log files. The default value is `logs/`.
 
 ### `--companies`
 This reads from the specified file for a list of companies. The default value is `companies.txt`.
